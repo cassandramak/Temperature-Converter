@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Temperature Converter</title> <!--Ensuring that on a browser tab, the title is 'Temperature Converter'-->
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="converter.css"> <!--Linking a separate CSS stylesheet to the HTML file-->
+</head>
+<body>
+  <h2>Temperature Converter</h2> <!--Using <h2> so that the heading is big and bold-->
+  <input type="text" id="temperature" placeholder="Enter temperature here..."> <!--Using placeholder text so that I give the user clear directions-->
+  <br>
+  <br>
+  <select id="unit">
+    <option value="1">Celsius to Fahrenheit</option> <!--Option 1 on the drop-down menu-->
+    <option value="2">Fahrenheit to Celsius</option> <!--Option 2 on the drop-down menu-->
+  </select>
+  <br>
+  <br>
+  <button onclick="convertTemp()">Convert</button> <!--Making sure a function is linked to the button (onclick) so that whem it's clicked, it performs an action-->
+  <p id="result"></p> <!--Putting an empty <p> where te result of conversion will be displayed-->
+<script src="converter.js"></script> <!--Linking a separate JavaScript document to the HTML file-->
+</body>
+</html>

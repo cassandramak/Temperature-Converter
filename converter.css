@@ -1,0 +1,27 @@
+
+button { /*Styling the button because I do not want it to have a boring look*/
+    background-color: #1E90FF;
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    line-height: 0.1;
+    text-align: center;
+    text-decoration: none;
+    display: block;
+    font-size: 16px;
+    margin: 2px 1px;
+    cursor: pointer;
+    width: 170px;
+    }
+
+h2 {
+    font-size: 15px; /*Adjusting the font size of the heading so that it fits my vision*/
+    }
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif; /*Making the font family verdana and the likes because they are readable even when small*/
+    }
+
+select {
+    width: 170px; /*Adjusting the size of the 'select box' just so it's the same seze as the input box and button*/
+    }
